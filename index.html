@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sun Rise Hotel</title>
+</head>
+<body>
+    <div style="text-align: center;">
+        <h1>Sun Rise Hotel</h1>
+        <h2>Reservation form</h2>
+
+        <style>
+            body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            }
+
+            h1, h2 {
+            color: #2c3e50;
+            }
+
+            div {
+            margin: 10px 0;
+            }
+
+            input, select, textarea, button {
+            font-size: 16px;
+            padding: 8px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 80%;
+            max-width: 400px;
+            }
+
+            input[type="checkbox"] {
+            width: auto;
+            }
+
+            label {
+            font-weight: bold;
+            }
+
+            button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            }
+
+            button:hover {
+            background-color: #2980b9;
+            }
+
+            button[type="reset"] {
+            background-color: #e74c3c;
+            }
+
+            button[type="reset"]:hover {
+            background-color: #c0392b;
+            }
+
+            textarea {
+            resize: none;
+            }
+
+            .center {
+            text-align: center;
+            }
+
+            .services div {
+            display: inline-block;
+            margin: 5px 10px;
+            }
+        </style>
+
+    
+
+        <div class="center">
+            Last Name: <input type="text" name="lastName" id="lastName" placeholder="Coutinho" required><br>
+        </div>
+        <div class="center">
+            First Name: <input type="text" name="firstName" id="firstname" placeholder="Pedro" required><br>
+        </div>
+        <div class="center">
+            Email: <input type="text" name="Email" id="Email" placeholder="123@gmail.com" required><br>
+        </div>
+
+        <div class="center">
+            <label for="roomType">Room Type:</label>
+            <select name="roomType" id="roomType" required>
+            <option value="single">Single</option>
+            <option value="double">Double</option>
+            <option value="suite">Suite</option>
+            </select>
+        </div>
+
+        <div class="center">
+            <label for="checkInDate">Check-in Date:</label>
+            <input type="date" name="checkInDate" id="checkInDate" required>
+        </div>
+
+        <div class="center">
+            <label for="checkOutDate">Check-out Date:</label>
+            <input type="date" name="checkOutDate" id="checkOutDate" required>
+        </div>
+
+        <div class="center services">
+            <h3>Select Services:</h3>
+            <div>
+            <input type="checkbox" id="wifi" name="services" value="wifi">
+            <label for="wifi">Wi-Fi</label>
+            </div>
+            <div>
+            <input type="checkbox" id="breakfast" name="services" value="breakfast">
+            <label for="breakfast">Breakfast</label>
+            </div>
+            <div>
+            <input type="checkbox" id="parking" name="services" value="parking">
+            <label for="parking">Parking</label>
+            </div>
+            <div>
+            <input type="checkbox" id="spa" name="services" value="spa">
+            <label for="spa">Spa</label>
+            </div>
+        </div>
+
+        <div class="center">
+            <label for="fileUpload">Upload ID Proof:</label>
+            <input type="file" id="fileUpload" name="fileUpload" accept=".jpg,.jpeg,.png,.pdf" required>
+        </div>
+
+        <div class="center">
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Add any special requests or comments about your reservation here..." required></textarea>
+        </div>
+
+        <div class="center">
+            <button type="submit">Submit</button>
+        </div>
+
+        <div class="center">
+            <button type="reset">Reset</button>
+        </div>
+</body>
+</html>
